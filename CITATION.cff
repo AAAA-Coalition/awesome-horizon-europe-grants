@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+type: dataset
+title: "Awesome Horizon Europe grants"
+abstract: "A curated list of resources for preparing Horizon Europe applications: official guides, portals, data, tools, templates and open project results. Not affiliated with the European Commission."
+authors:
+  - name: "AAAA Coalition"
+repository-code: "https://github.com/AAAA-Coalition/awesome-horizon-europe-grants"
+url: "https://github.com/AAAA-Coalition/awesome-horizon-europe-grants"
+license: CC0-1.0
+keywords:
+  - "awesome"
+  - "awesome-list"
+  - "eu-funding"
+  - "research-funding"
+  - "horizon-europe"
+  - "grants"

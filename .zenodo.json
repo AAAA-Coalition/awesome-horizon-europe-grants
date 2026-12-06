@@ -1,0 +1,29 @@
+{
+  "title": "Awesome Horizon Europe grants",
+  "upload_type": "other",
+  "description": "<p>A curated list of resources for preparing Horizon Europe applications: official guides, portals, data, tools, templates and open project results. Not affiliated with the European Commission.</p><p>Source: <a href=\"https://github.com/AAAA-Coalition/awesome-horizon-europe-grants\">https://github.com/AAAA-Coalition/awesome-horizon-europe-grants</a></p>",
+  "creators": [
+    {
+      "name": "AAAA Coalition"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-zero",
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "eu-funding",
+    "research-funding",
+    "horizon-europe",
+    "grants"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AAAA-Coalition/awesome-horizon-europe-grants",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
